@@ -1,0 +1,94 @@
+
+/* General Settings */
+body {
+    background-color: #f4f6fb;
+    font-family: Arial, sans-serif;
+    color: #263238;
+}
+
+/* Main Heading */
+h1 {
+    color: #4936a8;
+    font-weight: bold;
+}
+
+h3 {
+    color: #4936a8;
+    font-weight: 600;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    background-color: #ffffff;
+}
+
+/* Form Inputs */
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: #7965d5;
+    box-shadow: 0 0 5px rgba(121, 101, 213, 0.3);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #5945b5;
+    border-color: #5945b5;
+}
+
+.btn-primary:hover {
+    background-color: #40318c;
+}
+
+.btn-success {
+    background-color: #239b78;
+    border-color: #239b78;
+}
+
+.btn-success:hover {
+    background-color: #18775c;
+}
+
+/* Error Box */
+#errorBox {
+    border-radius: 10px;
+}
+
+/* Students List */
+#studentsList {
+    line-height: 2;
+}
+
+/* Mercy Report */
+#mercyReport {
+    background-color: #f8f7ff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+}
