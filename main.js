@@ -186,7 +186,7 @@ const generalAverage = updatedStudents.length > 0
             </p>
         `).join("")}
 
-        <h5>General Average After Mercy: ${generalAverage}</h5>
+        <h5>General Average After Mercy: ${Number(generalAverage).toFixed(2)}</h5>
     `;
 
 }
