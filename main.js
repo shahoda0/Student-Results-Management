@@ -182,7 +182,7 @@ const generalAverage = updatedStudents.length > 0
 
         ${updatedStudents.map(student => `
             <p>
-                ${student.name} - New Average: ${student.newAverage}
+                ${student.name} - New Average: ${Number(student.newAverage).toFixed(2)}
             </p>
         `).join("")}
 
